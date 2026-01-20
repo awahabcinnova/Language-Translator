@@ -1,0 +1,199 @@
+# ======================================
+# ROOT LEVEL .GITIGNORE
+# ======================================
+
+# ==================== #
+# Environment Files    #
+# ==================== #
+.env
+.env.local
+.env.development
+.env.production
+.env.test
+.env.staging
+.env.backup
+.env.backup.*
+
+# ==================== #
+# IDE & Editor Files   #
+# ==================== #
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# JetBrains IDEs
+*.iml
+*.iws
+*.ipr
+.out/
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# Atom
+.atom/
+
+# Visual Studio
+*.user
+*.userosscache
+*.suo
+*.cs
+*.h
+*.sln
+*.sln.docstates
+
+# ==================== #
+# OS Generated Files   #
+# ==================== #
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+._*
+
+# Windows
+Thumbs.db
+ehthumbs.db
+desktop.ini
+*.tmp
+*.temp
+
+# Linux
+*~
+
+# ==================== #
+# Logs & Temp Files    #
+# ==================== #
+*.log
+logs/
+*.out
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ==================== #
+# Build Artifacts      #
+# ==================== #
+/dist/
+/build/
+/.vite/
+/coverage/
+.nyc_output/
+
+# ==================== #
+# Dependency Folders   #
+# ==================== #
+/node_modules/
+/__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# ==================== #
+# Testing & Coverage   #
+# ==================== #
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+
+# ==================== #
+# Documentation        #
+# ==================== #
+docs/_build/
+
+# ==================== #
+# Local Config Files   #
+# ==================== #
+config.json
+*.config
+settings.json
+
+# ==================== #
+# Backup Files         #
+# ==================== #
+*.bak
+*.backup
+*.old
+*.orig
+
+# ==================== #
+# Temporary Files      #
+# ==================== #
+tmp/
+temp/
+*.tmp
+*.temp
+
+# ==================== #
+# Process Files        #
+# ==================== #
+*.pid
+*.seed
+*.pid.lock
+
+# ==================== #
+# Package Manager      #
+# ==================== #
+# npm
+package-lock.json
+yarn.lock
+
+# pip
+pip-log.txt
+pip-delete-this-directory.txt
+*.egg-info
+
+# poetry
+poetry.lock
+
+# ==================== #
+# Docker               #
+# ==================== #
+.dockerignore
+docker-compose.override.yml
+
+# ==================== #
+# CI/CD                #
+# ==================== #
+.github/
+.gitlab-ci.yml
+.travis.yml
+.circleci/
+
+# ==================== #
+# Project Specific     #
+# ==================== #
+# Add any project-specific ignore patterns here
+*.local
+*.development
+*.staging
+*.production
